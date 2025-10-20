@@ -1,6 +1,6 @@
 # WDBX Editor
 
-[Latest Download](https://ci.appveyor.com/api/projects/majorcyto/wdbxeditor/artifacts/WDBXEditor.zip) · [WoWDev Discord](https://discord.gg/EzKJjtv)
+[Latest Download](https://github.com/rektbyfaith/WDBX-Editor--WoW-Modding/releases/download/Release/WDBXEditor.zip) · [My Discord](https://discord.gg/EzKJjtv)
 
 WDBX Editor is a definition-driven editor for World of Warcraft data files with full read/write support across releases for DBC, DB2, WDB, ADB, and DBCache. Definitions describe column layouts to ensure reliable parsing across game versions.
 
